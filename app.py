@@ -31,3 +31,5 @@ def predict_spam(message: Message):
         "input": message.text,
         "prediction": prediction
     }
+
+#  This for FastAPI   
