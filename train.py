@@ -10,6 +10,7 @@ from sklearn.metrics import accuracy_score
 df = pd.read_csv("spam.csv", encoding="latin-1")[["v1", "v2"]]
 df.columns = ["label", "message"]
 
+#data taken from kaggle
 # Clean text
 def clean_text(text):
     text = text.lower()
